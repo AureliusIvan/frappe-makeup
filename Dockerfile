@@ -1,4 +1,4 @@
-FROM frappe/bench:v5.24.1
+FROM frappe/bench:v5.32.0
 
 # Install redis-server
 USER root
